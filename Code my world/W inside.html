@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My World</title>
+    <link rel="stylesheet" href="style2.css">  
+ </head> 
+ <body>
+     <div class="stars"></div>
+     <div class="main-box">
+   <div class="container-1"> 
+     <div class="Introduction">
+        <h1>My name!!!</h1>
+        <p>My name is Kinayudhia Nararya H. and I am a student of SMPIT Fitrah Hanniah. im a very humble and normal person. i enjoy many many things and you can see all of my interest below here!!
+        </p>
+    </div>
+    <div class="photo">
+        <img src="Pic-kinay.jpeg" alt="photo">
+    </div>
+   </div>
+
+   <div class="container-2">
+    <div class="Interest"> 
+        <h1>My Interest!!!</h1>
+        <p>Below are some of my interest, you can click the picture to see more about it!!</p>
+    </div>
+    <div class="photo-clicker-1"> 
+        <a href="W Fav-char.html">
+        <img src="Pic-favchar_front page.jpeg" alt="photo-clicker-1">
+        </a>
+   </div>
+   
+   <!-- 🎧 POPUP -->
+    <div class="music-popup" id="popup">
+        <p>Do you want music? 🎧</p>
+        <button onclick="playMusic()">Yes</button>
+        <button onclick="closePopup()">No</button>
+    </div>
+
+    <!-- 🎵 AUDIO -->
+    <audio id="bg-music" loop>
+        <source src="V-Sway To My Beat In Cosmos by Robin (Chevy).mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- ⚙️ SCRIPT -->
+    <script>
+        function playMusic() {
+            var music = document.getElementById("bg-music");
+            music.play();
+            document.getElementById("popup").style.display = "none";
+        }
+
+        function closePopup() {
+            document.getElementById("popup").style.display = "none";
+        }
+    </script>
+
+ </body>
+</html>

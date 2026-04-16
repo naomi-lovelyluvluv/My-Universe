@@ -1,0 +1,41 @@
+/* 🎧 Popup */
+.music-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* 🌸 Background (simple, not your board) */
+body {
+    margin: 0;
+    background-image: url("Pic-FlowerBackground.png"); /* your flower pic */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* nice effect 👀 */
+}
+
+/* 🖼️ Board layout */
+.board-container {
+    display: flex;
+    justify-content: center;
+    padding: 1px 1px;
+}
+
+/* 📱 Make image responsive */
+.board {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* 🎵 Hide audio */
+#bg-music {
+    display: none;
+}

@@ -1,0 +1,82 @@
+/* 🌸 BODY (ONLY ONE!!) */
+body {
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    background-image: url("Pic-frontpage.png"); /* YOUR IMAGE */
+    background-size: cover;
+    background-position: center;
+
+    font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+}
+
+/* 📦 MAIN BOX */
+.main-box {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 40px;
+    border-radius: 20px;
+    width: 300px;
+    text-align: center;
+}
+
+/* ✨ OPENING */
+.opening {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 📝 TITLE */
+.opening h1 {
+    font-size: 2rem;
+    color: #333;
+    margin: 0;
+}
+
+/* 🔘 BUTTON */
+.RB {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #240f40;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+/* Container for stars */
+.stars {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* allows clicks through stars */
+}
+
+/* Each star */
+.star {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.5;
+    animation: twinkle 2s infinite;
+    box-shadow: 0 0 4px white;
+}
+
+/* Animation that moves stars downward */
+@keyframes twinkle {
+   0% {
+        opacity: 0.2;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0.2;
+    }
+    }

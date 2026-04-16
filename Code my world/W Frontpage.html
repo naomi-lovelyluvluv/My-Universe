@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Universe</title>
+    <link rel="stylesheet" href="style.css">  
+</head> 
+<body>
+   <div class="stars"></div>
+  <div class="main-box">
+      
+      <div class="opening">
+         <h1>Welcome to My World!!!</h1>
+         <a href="W inside.html" class="RB">Click me!!</a>
+      </div>
+
+  </div>
+<script>
+const starsContainer = document.querySelector(".stars");
+
+const numberOfStars = 100; // you can increase this!
+
+for (let i = 0; i < numberOfStars; i++) {
+    const star = document.createElement("div");
+    star.classList.add("star");
+
+    // random position
+    star.style.left = Math.random() * 100 + "vw";
+    star.style.top = Math.random() * 100 + "vh";
+
+    // random size
+    const size = Math.random() * 2 + 1;
+    star.style.width = size + "px";
+    star.style.height = size + "px";
+
+    // random speed
+    const duration = Math.random() * 5 + 3;
+    star.style.animationDuration = duration + "s";
+
+    starsContainer.appendChild(star);
+    
+    star.style.animation = `twinkle ${Math.random() * 3 + 1}s infinite ease-in-out`;
+}
+</script>
+</body>
+</html>

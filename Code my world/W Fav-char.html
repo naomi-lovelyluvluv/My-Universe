@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fav Characters</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+
+<body>
+
+    <!-- 🎧 POPUP -->
+    <div class="music-popup" id="popup">
+        <p>Do you want music? 🎧</p>
+        <button onclick="playMusic()">Yes</button>
+        <button onclick="closePopup()">No</button>
+    </div>
+
+    <!-- 🎵 AUDIO -->
+    <audio id="bg-music" loop>
+        <source src="V-Love by wave to earth.mp3" type="audio/mpeg">
+    </audio>
+
+     <!-- 🖼️ YOUR BOARD (scrollable now) -->
+    <div class="board-container">
+        <img src="Pic-Favchar_inside.png" class="board">
+    </div>
+
+    <!-- ⚙️ SCRIPT -->
+    <script>
+        function playMusic() {
+            var music = document.getElementById("bg-music");
+            music.play();
+            document.getElementById("popup").style.display = "none";
+        }
+
+        function closePopup() {
+            document.getElementById("popup").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
